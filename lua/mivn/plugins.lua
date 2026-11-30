@@ -6,8 +6,8 @@
 vim.pack.add({
   -- The basics: syntax, language servers, the file tree.
 
-  -- grammars (v0.9.3+883, 2026-11-07)
-  { src = "https://github.com/nvim-treesitter/nvim-treesitter", version = "19bdfc04f40ed2ccb3340591d125f759b0406875" },
+  -- grammars (v0.9.3+886, 2026-11-16)
+  { src = "https://github.com/nvim-treesitter/nvim-treesitter", version = "0bf28a34f1da3259809807d4b4b63c93aa9055aa" },
   -- per-server configs, not a client (v2.12.0, 2026-09-23)
   { src = "https://github.com/neovim/nvim-lspconfig", version = "4d363f93c3581b9212a24f7a830d7590b3f050af" },
   -- the file tree (v1.19.0, 2026-10-21)
