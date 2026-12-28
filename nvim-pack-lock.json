@@ -46,9 +46,9 @@
       "version": "'d0b8d652d3a776a29b09f9c14f87717e455c52f6'"
     },
     "nvim-treesitter": {
-      "rev": "5cd21b87616e532f40c0dea11ec35b42e3301d17",
+      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
-      "version": "'5cd21b87616e532f40c0dea11ec35b42e3301d17'"
+      "version": "'194492ac65136f5ad94e1815624cc8c2c59851c1'"
     },
     "which-key.nvim": {
       "rev": "fcbf4eea17cb299c02557d576f0d568878e354a4",
