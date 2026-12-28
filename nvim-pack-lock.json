@@ -36,19 +36,19 @@
       "version": "'7e8584a06b86902c64227e4abd0c39ae74061101'"
     },
     "nvim-lspconfig": {
-      "rev": "4d363f93c3581b9212a24f7a830d7590b3f050af",
+      "rev": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8",
       "src": "https://github.com/neovim/nvim-lspconfig",
-      "version": "'4d363f93c3581b9212a24f7a830d7590b3f050af'"
+      "version": "'4648fd8ba5c678d7e2db75ae44ffac269bb589d8'"
     },
     "nvim-tree.lua": {
-      "rev": "9a2e0006d42f292eb3ade7dfdff201a7429a780c",
+      "rev": "d0b8d652d3a776a29b09f9c14f87717e455c52f6",
       "src": "https://github.com/nvim-tree/nvim-tree.lua",
-      "version": "'9a2e0006d42f292eb3ade7dfdff201a7429a780c'"
+      "version": "'d0b8d652d3a776a29b09f9c14f87717e455c52f6'"
     },
     "nvim-treesitter": {
-      "rev": "19bdfc04f40ed2ccb3340591d125f759b0406875",
+      "rev": "5cd21b87616e532f40c0dea11ec35b42e3301d17",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
-      "version": "'19bdfc04f40ed2ccb3340591d125f759b0406875'"
+      "version": "'5cd21b87616e532f40c0dea11ec35b42e3301d17'"
     },
     "which-key.nvim": {
       "rev": "fcbf4eea17cb299c02557d576f0d568878e354a4",

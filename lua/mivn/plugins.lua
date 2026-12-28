@@ -6,12 +6,12 @@
 vim.pack.add({
   -- The basics: syntax, language servers, the file tree.
 
-  -- grammars (v0.9.3+883, 2026-11-07)
-  { src = "https://github.com/nvim-treesitter/nvim-treesitter", version = "19bdfc04f40ed2ccb3340591d125f759b0406875" },
-  -- per-server configs, not a client (v2.12.0, 2026-09-23)
-  { src = "https://github.com/neovim/nvim-lspconfig", version = "4d363f93c3581b9212a24f7a830d7590b3f050af" },
-  -- the file tree (v1.19.0, 2026-10-21)
-  { src = "https://github.com/nvim-tree/nvim-tree.lua", version = "9a2e0006d42f292eb3ade7dfdff201a7429a780c" },
+  -- grammars (v0.9.3+896, 2026-12-05)
+  { src = "https://github.com/nvim-treesitter/nvim-treesitter", version = "5cd21b87616e532f40c0dea11ec35b42e3301d17" },
+  -- per-server configs, not a client (v2.13.0, 2026-11-18)
+  { src = "https://github.com/neovim/nvim-lspconfig", version = "4648fd8ba5c678d7e2db75ae44ffac269bb589d8" },
+  -- the file tree (v1.20.0, 2026-11-27)
+  { src = "https://github.com/nvim-tree/nvim-tree.lua", version = "d0b8d652d3a776a29b09f9c14f87717e455c52f6" },
   -- what can follow the key I just pressed (v3.17.0, 2025-02-22)
   { src = "https://github.com/folke/which-key.nvim", version = "fcbf4eea17cb299c02557d576f0d568878e354a4" },
 
